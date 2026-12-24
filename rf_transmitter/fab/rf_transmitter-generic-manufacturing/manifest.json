@@ -1,0 +1,12 @@
+{
+  "createdBy": "KiCad Studio",
+  "profile": "generic",
+  "pcbFile": "rf_transmitter.kicad_pcb",
+  "schematicFile": "rf_transmitter.kicad_sch",
+  "includes": {
+    "gerbers": true,
+    "drill": true,
+    "bom": true,
+    "pickAndPlace": true
+  }
+}

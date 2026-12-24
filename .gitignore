@@ -1,0 +1,7 @@
+# KiCad temporary/cache/backup files
+fp-info-cache
+.history/
+*-backups/
+*.lck
+~*.lck
+_autosave-*
